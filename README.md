@@ -19,16 +19,16 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[EF Core Multiple Result Sets with Stored Procedures](https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/)**
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
 - **[C# Nullable Reference Types and #nullable enable Explained](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
-- **[C# Generics: A Practical Guide to Generic Classes, Methods, and Constraints](https://khalidabuhakmeh.com/posts/csharp-generics-explained/)**
+- **[C# Generics: Generic Classes, Methods, and Constraints](https://khalidabuhakmeh.com/posts/csharp-generics-explained/)**
 - **[C# Write to File: WriteAllText, AppendAllText, and StreamWriter](https://khalidabuhakmeh.com/posts/csharp-write-to-file/)**
 - **[C# try/catch: Exception Handling in C# with Examples](https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/)**
-- **[Read an Excel File in C#: ExcelDataReader, ClosedXML, and No-Library OpenXML](https://khalidabuhakmeh.com/posts/csharp-read-excel-file/)**
+- **[Read an Excel File in C#: ExcelDataReader, ClosedXML, OpenXML](https://khalidabuhakmeh.com/posts/csharp-read-excel-file/)**
 - **[C# Cheat Sheet: Modern Syntax Reference with Examples](https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/)**
 - **[Blazor WASM vs Server vs Hybrid: Which Render Mode to Use?](https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/)**
 - **[GitHub Actions Cron: Skip Builds When No Posts Are Due](https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/)**
-- **[How to Loop Through a List in C#: Every Way, Benchmarked](https://khalidabuhakmeh.com/posts/how-to-loop-through-a-list-in-csharp/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
