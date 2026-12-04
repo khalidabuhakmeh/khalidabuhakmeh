@@ -19,6 +19,7 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[Build and Test a NuGet Package Locally](https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/)**
 - **[EF Core Multiple Result Sets with Stored Procedures](https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/)**
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
 - **[C# Nullable Reference Types and #nullable enable Explained](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
@@ -28,7 +29,6 @@ Some of my favorite posts include:
 - **[Read an Excel File in C#: ExcelDataReader, ClosedXML, OpenXML](https://khalidabuhakmeh.com/posts/csharp-read-excel-file/)**
 - **[C# Cheat Sheet: Modern Syntax Reference with Examples](https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/)**
 - **[Blazor WASM vs Server vs Hybrid: Which Render Mode to Use?](https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/)**
-- **[GitHub Actions Cron: Skip Builds When No Posts Are Due](https://khalidabuhakmeh.com/posts/skip-scheduled-static-site-builds-github-actions/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
