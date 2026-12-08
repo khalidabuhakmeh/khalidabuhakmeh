@@ -19,6 +19,7 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[Fix: Antiforgery Token Was Not Provided in ASP.NET Core](https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/)**
 - **[Build and Test a NuGet Package Locally](https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/)**
 - **[EF Core Multiple Result Sets with Stored Procedures](https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/)**
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
@@ -28,7 +29,6 @@ Some of my favorite posts include:
 - **[C# try/catch: Exception Handling in C# with Examples](https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/)**
 - **[Read an Excel File in C#: ExcelDataReader, ClosedXML, OpenXML](https://khalidabuhakmeh.com/posts/csharp-read-excel-file/)**
 - **[C# Cheat Sheet: Modern Syntax Reference with Examples](https://khalidabuhakmeh.com/posts/csharp-cheat-sheet/)**
-- **[Blazor WASM vs Server vs Hybrid: Which Render Mode to Use?](https://khalidabuhakmeh.com/posts/blazor-render-modes-wasm-server-hybrid/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
