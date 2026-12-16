@@ -19,6 +19,7 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[Play Sounds From a Single-File C# App (dotnet run ding.cs)](https://khalidabuhakmeh.com/posts/play-sounds-from-a-single-file-csharp-app/)**
 - **[Ship Agent Skills and a Spectre.Console Card in a NuGet Package](https://khalidabuhakmeh.com/posts/ship-agent-skills-in-a-nuget-package/)**
 - **[Fix: Antiforgery Token Was Not Provided in ASP.NET Core](https://khalidabuhakmeh.com/posts/fix-antiforgery-token-not-provided-aspnet-core/)**
 - **[Build and Test a NuGet Package Locally](https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/)**
@@ -28,7 +29,6 @@ Some of my favorite posts include:
 - **[C# Generics: Generic Classes, Methods, and Constraints](https://khalidabuhakmeh.com/posts/csharp-generics-explained/)**
 - **[C# Write to File: WriteAllText, AppendAllText, and StreamWriter](https://khalidabuhakmeh.com/posts/csharp-write-to-file/)**
 - **[C# try/catch: Exception Handling in C# with Examples](https://khalidabuhakmeh.com/posts/csharp-exception-handling-try-catch/)**
-- **[Read an Excel File in C#: ExcelDataReader, ClosedXML, OpenXML](https://khalidabuhakmeh.com/posts/csharp-read-excel-file/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
