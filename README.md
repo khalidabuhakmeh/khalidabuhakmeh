@@ -19,6 +19,7 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[Fix CS0618: 'Member' Is Obsolete in C# After a .NET Upgrade](https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/)**
 - **[Fix NETSDK1045: The Current .NET SDK Does Not Support Targeting](https://khalidabuhakmeh.com/posts/fix-netsdk1045-current-dotnet-sdk-does-not-support-targeting/)**
 - **[Play Sounds From a Single-File C# App (dotnet run ding.cs)](https://khalidabuhakmeh.com/posts/play-sounds-from-a-single-file-csharp-app/)**
 - **[Ship Agent Skills and a Spectre.Console Card in a NuGet Package](https://khalidabuhakmeh.com/posts/ship-agent-skills-in-a-nuget-package/)**
@@ -28,7 +29,6 @@ Some of my favorite posts include:
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
 - **[C# Nullable Reference Types and #nullable enable Explained](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
 - **[C# Generics: Generic Classes, Methods, and Constraints](https://khalidabuhakmeh.com/posts/csharp-generics-explained/)**
-- **[C# Write to File: WriteAllText, AppendAllText, and StreamWriter](https://khalidabuhakmeh.com/posts/csharp-write-to-file/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
