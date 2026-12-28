@@ -28,7 +28,7 @@ Some of my favorite posts include:
 - **[Build and Test a NuGet Package Locally](https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/)**
 - **[EF Core Multiple Result Sets with Stored Procedures](https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/)**
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
-- **[C# Nullable Reference Types and #nullable enable Explained](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
+- **[C# Nullable Reference Types: #nullable enable & CS8618 Fix](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
