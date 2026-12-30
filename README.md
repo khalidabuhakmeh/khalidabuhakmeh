@@ -19,6 +19,7 @@ Some of my favorite posts include:
 ### 📙 Blog Posts
 
 <!--START_SECTION:feed-->
+- **[ASPNETCORE_ENVIRONMENT: What It Does and How to Set It](https://khalidabuhakmeh.com/posts/aspnetcore-environment/)**
 - **[Singleton vs Scoped vs Transient in ASP.NET Core Explained](https://khalidabuhakmeh.com/posts/singleton-vs-scoped-vs-transient-aspnet-core/)**
 - **[Fix CS0618: 'Member' Is Obsolete in C# After a .NET Upgrade](https://khalidabuhakmeh.com/posts/fix-cs0618-member-is-obsolete/)**
 - **[Fix NETSDK1045: The Current .NET SDK Does Not Support Targeting](https://khalidabuhakmeh.com/posts/fix-netsdk1045-current-dotnet-sdk-does-not-support-targeting/)**
@@ -28,7 +29,6 @@ Some of my favorite posts include:
 - **[Build and Test a NuGet Package Locally](https://khalidabuhakmeh.com/posts/build-and-test-a-nuget-package-locally/)**
 - **[EF Core Multiple Result Sets with Stored Procedures](https://khalidabuhakmeh.com/posts/efcore-multiple-result-sets-with-stored-procedures/)**
 - **[Bevel: A Static Site Generator for ASP.NET Core](https://khalidabuhakmeh.com/posts/bevel-static-site-generator-for-aspnet-core/)**
-- **[C# Nullable Reference Types: #nullable enable & CS8618 Fix](https://khalidabuhakmeh.com/posts/csharp-nullable-reference-types/)**
 <!--END_SECTION:feed-->
 
 ### 🗃 OSS
